@@ -1,0 +1,13 @@
+{
+  "series": "TOP 4",
+  "accent": "#9BFF5C",
+  "seed": 13,
+  "slides": [
+    {"text": "4 inventos que nacieron *por accidente*", "image": "img1.jpg", "dur": 2.8},
+    {"text": "1. *Penicilina*: en 1928 Fleming vio que un moho frenaba a las bacterias en una placa olvidada", "image": "img1.jpg", "dur": 4.4},
+    {"text": "2. *Microondas*: Percy Spencer trabajaba con radares y sus primeras pruebas fueron con *palomitas*", "image": "img2.jpg", "dur": 4.2},
+    {"text": "3. *Post-it*: en 3M buscaban un pegamento fuerte y salió uno que *apenas pegaba*", "image": "img2.jpg", "dur": 4.0},
+    {"text": "4. *Velcro*: en 1941 a George de Mestral se le pegaban cardos al perro... y los miró al *microscopio*", "image": "img3.jpg", "dur": 4.4}
+  ],
+  "cta": "¿Cuál te sorprendió más? *Sígueme* para más"
+}
