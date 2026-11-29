@@ -1,0 +1,19 @@
+{"voice":"es-ES-ElviraNeural","rate":"+5%","gap":0.3,"tail":1.0,"music_seed":2,
+ "subs":{"suit":"Sweet","cáramel":"Caramel","jáwas":"Hawas","díguer":"Digger"},
+ "sections":[
+ {"tag":"01 · el gancho","sub":"regalos de navidad","title":["¿PARA","QUIÉN ES?"],
+  "say":"¿No sabes qué perfume regalar esta Navidad? Depende de para quién sea. Te lo pongo fácil.",
+  "key":["quién","fácil"],"card":{"type":"chips","items":["#regalosnavidad","#perfumesarabes","#ideasregalo","#navidad2026","#perfumetok"]}},
+ {"tag":"para tu amiga","sub":"la que siempre sale","title":["PARA TU","AMIGA"],"num":1,
+  "say":"Para tu amiga, la que nunca se pierde un plan: Salsa, de Armaf. Mandarina, jazmín y rosa. Pura energía.",
+  "key":["amiga","energía"],"card":{"type":"product","img":"img/salsa.jpg","name":"Armaf\nSalsa","price":"38 €","notes":["Mandarina","Jazmín","Rosa"]}},
+ {"tag":"para tu pareja","sub":"el que no falla","title":["PARA TU","PAREJA"],"num":2,
+  "say":"Para tu pareja: Jáwas Gold Díguer. Pera, canela y vainilla. De los que te hacen girar la cabeza.",
+  "key":["pareja","cabeza"],"card":{"type":"product","img":"img/hawas.jpg","name":"Rasasi Hawas\nGold Digger","price":"58 €","notes":["Pera","Canela","Vainilla"]}},
+ {"tag":"para los peques","sub":"suave y dulce","title":["PARA LOS","PEQUES"],"num":3,
+  "say":"Y para los peques: Suit Cáramel. Caramelo y fresa, tan suave que vale a partir de tres años. Y cuesta nueve con cincuenta y cinco.",
+  "key":["peques","tres"],"stamp":"DESDE 3 AÑOS","card":{"type":"product","img":"img/tubbees.png","name":"Tubbees\nSweet Caramel","price":"9,55 €","notes":["Caramelo","Fresa","Vainilla"]}},
+ {"tag":"final · tu turno","sub":"comenta","title":["¿A QUIÉN","SE LO DAS?"],
+  "say":"¿A quién se lo regalarías tú? Los tienes en el enlace de mi perfil.",
+  "key":["quién","enlace"],"card":{"type":"comments","head":"Comentarios","items":["Salsa para mi hermana","Hawas para mi novio","Sweet Caramel para mi peque"]}}
+ ]}
