@@ -1,0 +1,13 @@
+{
+  "series": "RADAR IA",
+  "accent": "#4FD1FF",
+  "seed": 17,
+  "slides": [
+    {"text": "El primer chatbot de la historia es de los *años 60*", "image": "img1.jpg", "dur": 3.2},
+    {"text": "Se llamaba *ELIZA* y lo creó Joseph Weizenbaum en el *MIT* entre 1964 y 1966", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Imitaba a un *psicoterapeuta*: te devolvía tus frases como preguntas", "image": "img1.jpg", "dur": 3.6},
+    {"text": "Según contó él mismo, su *secretaria* le pidió salir de la sala para hablar *a solas* con ELIZA", "image": "img2.jpg", "dur": 4.4},
+    {"text": "A eso se le llama *efecto ELIZA*: ver sentimientos humanos en una máquina", "image": "img3.jpg", "dur": 3.8}
+  ],
+  "cta": "¿Te ha pasado con la IA? *Sígueme* para más"
+}
