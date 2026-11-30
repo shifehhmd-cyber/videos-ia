@@ -1,0 +1,19 @@
+{"voice":"es-ES-ElviraNeural","rate":"+5%","gap":0.3,"tail":1.0,"music_seed":3,
+ "subs":{"jáwas":"Hawas","díguer":"Digger"},
+ "sections":[
+ {"tag":"01 · el gancho","sub":"perfume árabe","title":["HUELE","ADICTIVO"],
+  "say":"Este perfume árabe empieza fresco y acaba siendo adictivo. Te explico por qué, capa a capa.",
+  "key":["adictivo","capa"],"card":{"type":"product","img":"img/hawas.jpg","name":"Rasasi Hawas\nGold Digger","price":"58 €","notes":["Fougère","Dulce","Para él"]}},
+ {"tag":"capa 1 · salida","sub":"los primeros minutos","title":["FRESCO","AL PRINCIPIO"],"num":1,
+  "say":"Primero, la salida: bergamota, pera jugosa, lavanda y menta. Fresco y limpio.",
+  "key":["pera","fresco"],"card":{"type":"swatches","head":"Salida","items":[["Bergamota",[240,210,90]],["Pera",[190,210,110]],["Lavanda",[170,150,210]],["Menta",[120,200,170]]]}},
+ {"tag":"capa 2 · corazón","sub":"a la media hora","title":["UN TOQUE","ESPECIADO"],"num":2,
+  "say":"Luego, el corazón: canela y salvia. Aquí se vuelve cálido y especiado.",
+  "key":["canela","cálido"],"card":{"type":"swatches","head":"Corazón","items":[["Canela",[170,95,50]],["Salvia",[140,160,130]]]}},
+ {"tag":"capa 3 · fondo","sub":"lo que queda","title":["Y ACABA","DULCE"],"num":3,
+  "say":"Y el fondo: vainilla, ámbar, pachulí y cedro. Es lo que deja la estela que todos notan.",
+  "key":["vainilla","estela"],"stamp":"ESTELA","card":{"type":"swatches","head":"Fondo","items":[["Vainilla",[240,225,190]],["Ámbar",[210,140,50]],["Pachulí",[110,80,50]],["Cedro",[150,110,80]]]}},
+ {"tag":"final · tu turno","sub":"comenta","title":["¿TE LO","PROBARÍAS?"],
+  "say":"Es Jáwas Gold Díguer, de Rasasi. ¿Te lo probarías? Lo tienes en el enlace de mi perfil.",
+  "key":["probarías","enlace"],"card":{"type":"comments","head":"Comentarios","items":["Me lo apunto","Regalo para mi novio","Suena increíble"]}}
+ ]}
