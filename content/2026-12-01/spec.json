@@ -1,0 +1,13 @@
+{
+  "series": "MISTERIOS",
+  "accent": "#FF4D6D",
+  "seed": 19,
+  "slides": [
+    {"text": "En 1977 un radiotelescopio captó una señal del espacio que *nunca se ha repetido*", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Fue el *15 de agosto* en el telescopio *Big Ear* de Ohio", "image": "img1.jpg", "dur": 3.2},
+    {"text": "El astrónomo Jerry Ehman la rodeó en el papel y escribió al lado: *¡Wow!*", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Duró unos *72 segundos*, el tiempo máximo que el telescopio podía observar ese punto", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Venía de la zona de *Sagitario*. Se buscó de nuevo durante años... y *nada*", "image": "img3.jpg", "dur": 3.8}
+  ],
+  "cta": "¿Extraterrestres o algo natural? *Comenta*"
+}
