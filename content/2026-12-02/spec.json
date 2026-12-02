@@ -1,0 +1,13 @@
+{
+  "series": "DATOS QUE NO SABÍAS",
+  "accent": "#FF8FC7",
+  "seed": 23,
+  "slides": [
+    {"text": "Este animal puede regenerar parte de su *corazón*... y de su *cerebro*", "image": "img1.jpg", "dur": 3.8},
+    {"text": "Es el *ajolote*, un anfibio de México", "image": "img1.jpg", "dur": 2.8},
+    {"text": "También regenera *patas* y *médula espinal*, y sin dejar cicatriz", "image": "img2.jpg", "dur": 3.6},
+    {"text": "Su genoma tiene unos *32.000 millones* de pares de bases: unas *10 veces* el humano", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Pero en libertad solo vive en los canales de *Xochimilco*... y está en *peligro crítico*", "image": "img3.jpg", "dur": 4.0}
+  ],
+  "cta": "Sígueme: un *dato nuevo* cada día"
+}
