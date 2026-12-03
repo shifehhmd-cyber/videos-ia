@@ -1,0 +1,13 @@
+{
+  "series": "ESPACIO",
+  "accent": "#7AB8FF",
+  "seed": 29,
+  "slides": [
+    {"text": "Un *terrón de azúcar* de este material pesaría como una *montaña*", "image": "img2.jpg", "dur": 3.6},
+    {"text": "Es la materia de una *estrella de neutrones*: lo que queda de una estrella que explotó", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Según la *NASA*, ese terrón pesaría unos *1.000 millones de toneladas* en la Tierra", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Y toda la estrella mide apenas unos *20 km*: lo que una ciudad", "image": "img1.jpg", "dur": 3.4},
+    {"text": "Algunas giran rapidísimo: la de la *nebulosa del Cangrejo* da unas *30 vueltas por segundo*", "image": "img3.jpg", "dur": 4.2}
+  ],
+  "cta": "Sígueme: un *dato nuevo* cada día"
+}
