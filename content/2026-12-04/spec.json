@@ -1,0 +1,13 @@
+{
+  "series": "PSICOLOGÍA",
+  "accent": "#FFD166",
+  "seed": 31,
+  "slides": [
+    {"text": "La gente se fija en ti *mucho menos* de lo que crees", "image": "img1.jpg", "dur": 3.4},
+    {"text": "Se llama *efecto foco* y lo estudió el psicólogo Thomas *Gilovich*", "image": "img1.jpg", "dur": 3.6},
+    {"text": "En un experimento del año *2000*, unos estudiantes entraban en clase con una camiseta *vergonzosa*", "image": "img2.jpg", "dur": 4.2},
+    {"text": "Creían que la notaría *la mitad* de la clase", "image": "img2.jpg", "dur": 3.0},
+    {"text": "En realidad se fijó solo *1 de cada 4*... o menos", "image": "img3.jpg", "dur": 3.4}
+  ],
+  "cta": "Así que tranquilo: *nadie te mira tanto*"
+}
