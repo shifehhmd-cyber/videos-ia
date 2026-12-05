@@ -1,0 +1,33 @@
+{
+  "series": "HISTORIA",
+  "accent": "#F4A261",
+  "seed": 37,
+  "slides": [
+    {
+      "text": "En 1932 Australia mandó al *ejército* contra unos... *emús*",
+      "image": "img1.jpg",
+      "dur": 3.6
+    },
+    {
+      "text": "Unos *20.000* emús estaban arrasando los cultivos de trigo",
+      "image": "img1.jpg",
+      "dur": 3.4
+    },
+    {
+      "text": "Fueron *3 soldados*, *2 ametralladoras* y 10.000 balas",
+      "image": "img3.jpg",
+      "dur": 3.6
+    },
+    {
+      "text": "Resultado: menos de *1.000* emús abatidos... y unas *10 balas* por cada uno",
+      "image": "img2.jpg",
+      "dur": 4.0
+    },
+    {
+      "text": "El mayor al mando dijo que resistían las balas *como tanques*",
+      "image": "img3.jpg",
+      "dur": 3.6
+    }
+  ],
+  "cta": "Y así los emús *ganaron una guerra*"
+}
