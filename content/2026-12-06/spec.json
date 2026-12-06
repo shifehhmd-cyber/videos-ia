@@ -1,0 +1,12 @@
+{
+  "series": "TOP 3",
+  "accent": "#FF6B9A",
+  "seed": 41,
+  "slides": [
+    {"text": "3 cosas de *tu cuerpo* que seguro no sabías", "image": "img2.jpg", "dur": 2.8},
+    {"text": "1. Naciste con unos *300 huesos*. Un adulto tiene *206*: muchos se *fusionan* al crecer", "image": "img1.jpg", "dur": 4.4},
+    {"text": "2. Tu *cerebro* pesa solo el *2 %* de tu cuerpo... pero gasta cerca del *20 %* de tu energía", "image": "img2.jpg", "dur": 4.4},
+    {"text": "3. El hueso más pequeño, el *estribo*, está en tu *oído* y mide unos *3 mm*", "image": "img3.jpg", "dur": 4.0}
+  ],
+  "cta": "¿Cuál no sabías? *Comenta*"
+}
