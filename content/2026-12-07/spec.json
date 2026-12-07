@@ -1,0 +1,13 @@
+{
+  "series": "RADAR IA",
+  "accent": "#4FD1FF",
+  "seed": 43,
+  "slides": [
+    {"text": "Una IA hizo una jugada que *ningún humano* habría hecho... y ganó", "image": "img1.jpg", "dur": 3.6},
+    {"text": "Fue en *2016*, en Seúl: *AlphaGo* contra el campeón de Go *Lee Sedol*", "image": "img2.jpg", "dur": 3.8},
+    {"text": "En la partida 2 jugó el famoso *movimiento 37*", "image": "img1.jpg", "dur": 3.0},
+    {"text": "Según DeepMind, un jugador lo habría hecho *1 vez entre 10.000*", "image": "img3.jpg", "dur": 3.8},
+    {"text": "AlphaGo ganó *4 a 1*... pero Lee le respondió con su propia jugada genial: el *movimiento 78*", "image": "img2.jpg", "dur": 4.4}
+  ],
+  "cta": "¿Máquina o humano? *Comenta*"
+}
