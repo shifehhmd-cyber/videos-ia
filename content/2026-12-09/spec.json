@@ -1,0 +1,14 @@
+{
+  "series": "ANIMALES",
+  "accent": "#2EC4B6",
+  "seed": 27,
+  "slides": [
+    {"text": "Este animal da *uno de los golpes más rápidos* del reino animal", "image": "img1.jpg", "dur": 3.6},
+    {"text": "Es el *camarón mantis*, y no es ni camarón ni mantis", "image": "img1.jpg", "dur": 3.4},
+    {"text": "Sus pinzas en forma de maza funcionan como un *muelle cargado*", "image": "img2.jpg", "dur": 3.6},
+    {"text": "Golpean a unos *80 km/h* y rompen conchas de caracol", "image": "img2.jpg", "dur": 3.6},
+    {"text": "El golpe es tan rápido que forma *burbujas que implotan* y dañan a la presa otra vez", "image": "img2.jpg", "dur": 4.2},
+    {"text": "Y sus ojos tienen *12 tipos* de receptores de color. Nosotros, *3*", "image": "img3.jpg", "dur": 3.8}
+  ],
+  "cta": "¿Qué superpoder elegirías? *Comenta*"
+}
