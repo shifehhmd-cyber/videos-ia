@@ -1,0 +1,14 @@
+{
+  "series": "ESPACIO",
+  "accent": "#7B9CFF",
+  "seed": 28,
+  "slides": [
+    {"text": "Este domingo llega *una de las mejores lluvias de estrellas* del año", "image": "img1.jpg", "dur": 3.8},
+    {"text": "Son las *Gemínidas*: su pico es la noche del *13 al 14 de diciembre*", "image": "img1.jpg", "dur": 3.8},
+    {"text": "Con cielo oscuro se pueden ver hasta unos *120 meteoros por hora*", "image": "img2.jpg", "dur": 3.6},
+    {"text": "Y la Luna no molestará: es *creciente* y se pone poco después del Sol", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Lo raro: no vienen de un cometa, sino de los restos del *asteroide 3200 Faetón*", "image": "img3.jpg", "dur": 4.2},
+    {"text": "Busca un sitio oscuro, *lejos de las luces* de la ciudad, y mira hacia arriba", "image": "img2.jpg", "dur": 3.6}
+  ],
+  "cta": "¿Vas a salir a verlas? *Comenta*"
+}
