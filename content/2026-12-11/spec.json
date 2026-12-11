@@ -1,0 +1,14 @@
+{
+  "series": "PSICOLOGÍA",
+  "accent": "#FFC83D",
+  "seed": 29,
+  "slides": [
+    {"text": "¿Te fijas en un coche y de repente lo ves *por todas partes*?", "image": "img1.jpg", "dur": 3.6},
+    {"text": "No es casualidad: es la *ilusión de frecuencia*, también llamada *fenómeno Baader-Meinhof*", "image": "img1.jpg", "dur": 4.2},
+    {"text": "El nombre de ilusión de frecuencia lo propuso el lingüista *Arnold Zwicky* en *2005*", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Primero actúa la *atención selectiva*: tu cerebro empieza a fijarse en algo que antes ignoraba", "image": "img2.jpg", "dur": 4.2},
+    {"text": "Después, el *sesgo de confirmación*: cada vez que lo ves piensas \"¡otra vez!\"", "image": "img3.jpg", "dur": 3.8},
+    {"text": "Esa cosa no aparece más... *solo la notas más*", "image": "img3.jpg", "dur": 3.2}
+  ],
+  "cta": "¿Qué empezaste a ver por todas partes? *Comenta*"
+}
