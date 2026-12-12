@@ -1,0 +1,14 @@
+{
+  "series": "HISTORIA",
+  "accent": "#E8A23B",
+  "seed": 30,
+  "slides": [
+    {"text": "En 1919, una ola de *melaza* arrasó una calle de Boston", "image": "img1.jpg", "dur": 3.6},
+    {"text": "El 15 de enero reventó un tanque de acero de unos *15 metros* de alto en el North End", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Liberó unos *8,7 millones de litros* de melaza", "image": "img2.jpg", "dur": 3.4},
+    {"text": "La ola llegó a medir casi *8 metros* y avanzó a unos *56 km/h*", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Murieron *21 personas* y unas *150* resultaron heridas", "image": "img3.jpg", "dur": 3.6},
+    {"text": "El juicio cambió la ingeniería: desde entonces los planos deben ir *firmados y revisados*", "image": "img3.jpg", "dur": 4.2}
+  ],
+  "cta": "¿Conocías esta historia? *Comenta*"
+}
