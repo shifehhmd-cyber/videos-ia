@@ -1,0 +1,14 @@
+{
+  "series": "TOP 3",
+  "accent": "#4DD0E1",
+  "seed": 31,
+  "slides": [
+    {"text": "3 *récords extremos* de nuestro planeta", "image": "img1.jpg", "dur": 3.0},
+    {"text": "El más frío: *-89,2°C* en la estación Vostok, Antártida, el 21 de julio de 1983", "image": "img1.jpg", "dur": 4.4},
+    {"text": "El más caliente: *56,7°C* en el Valle de la Muerte, California, en 1913", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Ojo: ese récord está *discutido* por algunos expertos", "image": "img2.jpg", "dur": 3.2},
+    {"text": "El punto más profundo: el *abismo Challenger*, en la fosa de las Marianas", "image": "img3.jpg", "dur": 3.8},
+    {"text": "Está a casi *11 kilómetros* bajo el nivel del mar", "image": "img3.jpg", "dur": 3.4}
+  ],
+  "cta": "¿Cuál te parece más extremo? *Comenta*"
+}
