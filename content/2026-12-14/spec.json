@@ -1,0 +1,14 @@
+{
+  "series": "IA",
+  "accent": "#B388FF",
+  "seed": 32,
+  "slides": [
+    {"text": "En 1950, Alan Turing propuso una prueba para saber si una máquina *piensa*", "image": "img1.jpg", "dur": 4.0},
+    {"text": "La publicó en la revista *Mind* y la llamó el *juego de imitación*", "image": "img1.jpg", "dur": 3.6},
+    {"text": "Un juez chatea a ciegas con una *persona* y una *máquina*... y debe adivinar cuál es cuál", "image": "img2.jpg", "dur": 4.4},
+    {"text": "Turing predijo que hacia el *año 2000*, tras *5 minutos*, el juez no acertaría más del *70%* de las veces", "image": "img2.jpg", "dur": 4.6},
+    {"text": "En 2014, un chatbot que fingía ser un niño de 13 años engañó al *30%* de los jueces", "image": "img3.jpg", "dur": 4.2},
+    {"text": "Aún se debate si eso cuenta como *aprobar* el test", "image": "img3.jpg", "dur": 3.2}
+  ],
+  "cta": "¿Crees que hoy la IA lo aprobaría? *Comenta*"
+}
