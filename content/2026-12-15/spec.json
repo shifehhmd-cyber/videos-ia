@@ -1,0 +1,14 @@
+{
+  "series": "MISTERIOS",
+  "accent": "#FF4D6D",
+  "seed": 33,
+  "slides": [
+    {"text": "En 1959, *9 excursionistas* murieron en los Urales... y nadie supo explicar por qué", "image": "img1.jpg", "dur": 4.2},
+    {"text": "Su tienda apareció rajada *desde dentro*, con las botas y la ropa de abrigo todavía allí", "image": "img1.jpg", "dur": 4.2},
+    {"text": "Las huellas se alejaban en la nieve... algunas de *pies descalzos*", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Es el famoso *incidente del paso Diátlov*", "image": "img2.jpg", "dur": 3.0},
+    {"text": "En 2020, la fiscalía rusa concluyó: un *alud* y muerte por *hipotermia*", "image": "img3.jpg", "dur": 4.0},
+    {"text": "En 2021, un estudio mostró que un pequeño *alud de placa* era posible... pero sus autores no lo dan por *resuelto*", "image": "img3.jpg", "dur": 4.6}
+  ],
+  "cta": "¿Tú qué crees que pasó? *Comenta*"
+}
