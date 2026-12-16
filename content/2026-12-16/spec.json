@@ -1,0 +1,14 @@
+{
+  "series": "ANIMALES",
+  "accent": "#2EC4B6",
+  "seed": 34,
+  "slides": [
+    {"text": "El pulpo tiene *3 corazones*... y su sangre es *azul*", "image": "img1.jpg", "dur": 3.6},
+    {"text": "Uno bombea sangre a todo el cuerpo y los otros *dos* la mandan a las *branquias*", "image": "img1.jpg", "dur": 4.2},
+    {"text": "Es azul porque transporta el oxígeno con *hemocianina*, una proteína con *cobre*", "image": "img2.jpg", "dur": 4.2},
+    {"text": "Nosotros usamos *hemoglobina*, que lleva *hierro*: por eso la nuestra es roja", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Y ojo con lo de los *9 cerebros*: tiene uno central y una red nerviosa en cada brazo", "image": "img3.jpg", "dur": 4.4},
+    {"text": "Por eso sus brazos pueden moverse de forma *casi independiente*", "image": "img3.jpg", "dur": 3.6}
+  ],
+  "cta": "¿Sabías lo de la sangre azul? *Comenta*"
+}
