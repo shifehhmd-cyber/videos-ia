@@ -1,0 +1,14 @@
+{
+  "series": "ESPACIO",
+  "accent": "#7B9CFF",
+  "seed": 35,
+  "slides": [
+    {"text": "El *lunes 21* empieza el invierno... y estamos a punto de estar *más cerca del Sol*", "image": "img1.jpg", "dur": 4.2},
+    {"text": "El solsticio de diciembre llega el 21 a las *21:50* (hora de España): el día más corto del año en el hemisferio norte", "image": "img1.jpg", "dur": 4.8},
+    {"text": "Y el *3 de enero* la Tierra pasa por su *perihelio*: el punto de su órbita más cercano al Sol", "image": "img2.jpg", "dur": 4.4},
+    {"text": "Estaremos a unos *147,1 millones de km* del Sol", "image": "img2.jpg", "dur": 3.4},
+    {"text": "Entonces, ¿por qué hace frío? Por la *inclinación del eje* de la Tierra, no por la distancia", "image": "img3.jpg", "dur": 4.4},
+    {"text": "En invierno, el Sol nos llega *más bajo* y durante *menos horas*", "image": "img3.jpg", "dur": 3.6}
+  ],
+  "cta": "¿Lo sabías? *Comenta*"
+}
