@@ -1,0 +1,14 @@
+{
+  "series": "PSICOLOGÍA",
+  "accent": "#FFC83D",
+  "seed": 36,
+  "slides": [
+    {"text": "¿Por qué los que *menos saben* a veces son los que *más seguros* parecen?", "image": "img1.jpg", "dur": 4.0},
+    {"text": "En *1999*, Kruger y Dunning pusieron a prueba a estudiantes de *Cornell* en humor, lógica y gramática", "image": "img2.jpg", "dur": 4.8},
+    {"text": "Los que peor lo hicieron tendían a *sobreestimar* mucho su nivel", "image": "img2.jpg", "dur": 3.8},
+    {"text": "Es el famoso *efecto Dunning-Kruger*", "image": "img3.jpg", "dur": 3.2},
+    {"text": "Pero ojo: varios estudios dicen que puede ser en parte un *artefacto estadístico*", "image": "img3.jpg", "dur": 4.4},
+    {"text": "La mayoría de expertos acepta que *algo de verdad* hay... lo que se discute es *por qué* ocurre", "image": "img1.jpg", "dur": 4.6}
+  ],
+  "cta": "¿Conoces a alguien así? *Comenta*"
+}
