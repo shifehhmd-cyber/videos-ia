@@ -1,0 +1,14 @@
+{
+  "series": "HISTORIA",
+  "accent": "#E63946",
+  "seed": 37,
+  "slides": [
+    {"text": "En plena Primera Guerra Mundial, la guerra *se detuvo*... por Navidad", "image": "img1.jpg", "dur": 4.0},
+    {"text": "*24 de diciembre de 1914*, cerca de Ypres (Bélgica): soldados alemanes ponen *velas y árboles de Navidad* en sus trincheras", "image": "img1.jpg", "dur": 5.0},
+    {"text": "Cantan villancicos... y desde el otro lado los británicos *responden cantando*", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Salen a la *tierra de nadie* e intercambian comida, tabaco, botones y gorras", "image": "img2.jpg", "dur": 4.6},
+    {"text": "¿Y el famoso *partido de fútbol*? Hay pocos testimonios fiables: los historiadores *aún lo debaten*", "image": "img3.jpg", "dur": 4.8},
+    {"text": "A los mandos no les gustó nada: en *1915* hubo órdenes para que *no se repitiera*", "image": "img2.jpg", "dur": 4.4}
+  ],
+  "cta": "¿La conocías? *Comenta*"
+}
