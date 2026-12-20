@@ -1,0 +1,14 @@
+{
+  "series": "TOP 3",
+  "accent": "#4CAF50",
+  "seed": 38,
+  "slides": [
+    {"text": "Top 3 tradiciones de Navidad *más raras* del mundo", "image": "img2.jpg", "dur": 3.6},
+    {"text": "*3. Japón:* pollo frito por Navidad. Todo empezó con una campaña de KFC en *1974*: \"¡Kentucky para Navidad!\"", "image": "img1.jpg", "dur": 5.0},
+    {"text": "Allí *menos del 1%* de la gente se declara cristiana... y aun así hay colas para el pollo en Nochebuena", "image": "img1.jpg", "dur": 4.6},
+    {"text": "*2. Austria:* el *Krampus*. La noche del *5 de diciembre* acompaña a San Nicolás y castiga a los niños malos con *varas*", "image": "img2.jpg", "dur": 5.0},
+    {"text": "*1. Cataluña:* el *Caga Tió*. El 24 de diciembre, los niños tapan un tronco con una manta y le *dan con un palo* cantando", "image": "img3.jpg", "dur": 5.2},
+    {"text": "¿El premio? El tronco *\"caga\"* regalos y *turrón*", "image": "img3.jpg", "dur": 3.6}
+  ],
+  "cta": "¿Cuál es la más rara? *Comenta*"
+}
