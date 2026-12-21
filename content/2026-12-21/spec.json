@@ -1,0 +1,14 @@
+{
+  "series": "IA",
+  "accent": "#B388FF",
+  "seed": 39,
+  "slides": [
+    {"text": "La palabra *robot* no la inventó un ingeniero... sino un *escritor checo*", "image": "img3.jpg", "dur": 4.0},
+    {"text": "En *1920*, Karel Čapek publicó la obra de teatro *R.U.R.*, sobre una fábrica de trabajadores artificiales", "image": "img1.jpg", "dur": 4.8},
+    {"text": "Primero los iba a llamar *\"labori\"*... pero su hermano *Josef* le propuso *\"roboti\"*", "image": "img1.jpg", "dur": 4.4},
+    {"text": "Viene del checo *robota*: el *trabajo forzado* que los siervos debían a sus señores", "image": "img2.jpg", "dur": 4.4},
+    {"text": "Y ojo: los primeros robots *no eran de metal*. Eran seres artificiales de *carne y hueso*", "image": "img2.jpg", "dur": 4.4},
+    {"text": "Se estrenó en *1921*, y desde entonces la palabra conquistó *el mundo entero*", "image": "img3.jpg", "dur": 4.0}
+  ],
+  "cta": "¿Lo sabías? *Comenta*"
+}
