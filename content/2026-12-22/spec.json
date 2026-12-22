@@ -1,0 +1,14 @@
+{
+  "series": "MISTERIOS",
+  "accent": "#FF4D6D",
+  "seed": 40,
+  "slides": [
+    {"text": "Tres fareros *desaparecieron* de una isla en Escocia... y *nunca* se les volvió a ver", "image": "img1.jpg", "dur": 4.4},
+    {"text": "*15 de diciembre de 1900:* un barco que pasa junto a las islas Flannan ve que el faro está *apagado*", "image": "img1.jpg", "dur": 4.8},
+    {"text": "El *26 de diciembre* llega el relevo. Joseph Moore entra en el faro... y *no hay nadie*", "image": "img2.jpg", "dur": 4.6},
+    {"text": "Camas sin hacer, el *reloj parado*... y un detalle raro: faltan *dos* impermeables, pero el *tercero* sigue colgado", "image": "img2.jpg", "dur": 5.2},
+    {"text": "La teoría más aceptada: se los llevó *el mar*, quizá una *gran ola*", "image": "img3.jpg", "dur": 4.0},
+    {"text": "¿Y las entradas \"escalofriantes\" del diario? Muchos creen que se *inventaron años después*", "image": "img3.jpg", "dur": 4.4}
+  ],
+  "cta": "¿Tú qué crees que pasó? *Comenta*"
+}
