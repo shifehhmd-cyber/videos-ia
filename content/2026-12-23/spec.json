@@ -1,0 +1,14 @@
+{
+  "series": "ANIMALES",
+  "accent": "#2EC4B6",
+  "seed": 41,
+  "slides": [
+    {"text": "Los *renos* de Papá Noel esconden superpoderes *de verdad*", "image": "img1.jpg", "dur": 3.8},
+    {"text": "Sus ojos *cambian de color*: son *dorados* en verano y *azules* en invierno", "image": "img1.jpg", "dur": 4.4},
+    {"text": "Ese azul les ayuda a ver mejor en la *oscuridad* del invierno ártico", "image": "img1.jpg", "dur": 4.0},
+    {"text": "Además ven la *luz ultravioleta*: los líquenes que comen *resaltan* sobre la nieve", "image": "img2.jpg", "dur": 4.6},
+    {"text": "Y un dato navideño: los machos pierden la cornamenta entre finales de otoño y principios de invierno, pero las *hembras* la conservan *hasta la primavera*", "image": "img3.jpg", "dur": 5.2},
+    {"text": "Así que los renos con cuernos del trineo... probablemente son *hembras*", "image": "img3.jpg", "dur": 4.0}
+  ],
+  "cta": "¿Lo sabías? *Comenta*"
+}
