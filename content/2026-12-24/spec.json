@@ -1,0 +1,14 @@
+{
+  "series": "ESPACIO",
+  "accent": "#7B9CFF",
+  "seed": 42,
+  "slides": [
+    {"text": "Tal día como hoy, *24 de diciembre de 1968*, tres humanos pasaron la Nochebuena... *en la Luna*", "image": "img2.jpg", "dur": 4.8},
+    {"text": "Era el *Apolo 8*: la primera misión tripulada que *orbitó la Luna*", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Borman, Lovell y Anders dieron *10 vueltas* a la Luna en Nochebuena", "image": "img2.jpg", "dur": 4.0},
+    {"text": "Allí Bill Anders hizo la foto más famosa de la Tierra asomando sobre la Luna: *\"Earthrise\"*", "image": "img1.jpg", "dur": 4.8},
+    {"text": "Esa noche leyeron el *Génesis* en directo para *entre 500 y 1.000 millones* de personas, según las estimaciones", "image": "img1.jpg", "dur": 5.0},
+    {"text": "Y se despidieron deseando lo mejor a todos *\"en la buena Tierra\"*", "image": "img3.jpg", "dur": 4.0}
+  ],
+  "cta": "¡Feliz Nochebuena! *Comenta*"
+}
